@@ -27,17 +27,21 @@ const char NOME_BLUETOOTH[] = "DetectorGases-01";
 // LIMITES DOS SENSORES
 // ===============================
 
-// MQ-2
-const int MQ2_ATENCAO = 300;
-const int MQ2_PERIGO = 600;
+// Limites ajustados a partir de 2 minutos em ambiente normal.
+// Foi usada margem acima do maior valor observado na coleta.
+// Estes limites são referência do protótipo, não calibração em ppm ou °C.
 
-// MQ-135
-const int MQ135_ATENCAO = 300;
-const int MQ135_PERIGO = 600;
+// MQ-2: coleta 535..596 (média 566,72)
+const int MQ2_ATENCAO = 620;
+const int MQ2_PERIGO = 750;
 
-// Temperatura
-const float TEMP_ATENCAO = 40.0;
-const float TEMP_PERIGO = 60.0;
+// MQ-135: coleta 124..133 (média 129,49)
+const int MQ135_ATENCAO = 150;
+const int MQ135_PERIGO = 220;
+
+// LM35DZ: coleta 49,85..53,76 °C (média 51,83 °C)
+const float TEMP_ATENCAO = 60.0;
+const float TEMP_PERIGO = 75.0;
 
 
 // ===============================
