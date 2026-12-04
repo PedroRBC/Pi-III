@@ -1,11 +1,10 @@
-# Codigos-Pi-III
+# Codigos-Pi-III (SAFESENSE)
 
 Repositório com códigos Arduino do projeto.
 
 ## Código disponível
 
-- `detector_gas_incendio.ino`: detector de gás e incêndio usando MQ-2, MQ-135, DHT11, LED e buzzer.
-- `detector_gas_incendio_lm35dz.ino`: versão similar usando MQ-2, MQ-135, LM35DZ, LED, buzzer e módulo Bluetooth HC-05.
+- `detector.ino`: detector de gás e incêndio usando MQ-2, MQ-135, LM35DZ, LED, buzzer e módulo Bluetooth HC-05.
 - `app-android/`: app Android **SafeSense**, que recebe os dados do HC-05, mostra os valores, gera alertas no celular e exibe estatísticas.
 
 ## Ligação do HC-05 (versão LM35DZ)
